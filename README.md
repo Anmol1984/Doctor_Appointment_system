@@ -15,7 +15,7 @@ A basic backend API for registering patients and doctors, logging in, and managi
 4. Start the API:
 
    ```bash
-   npm run dev
+   node src/server.js
    ```
 
 The API runs at `http://localhost:5000` by default.
